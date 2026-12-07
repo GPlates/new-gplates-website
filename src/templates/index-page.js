@@ -285,7 +285,7 @@ const IndexPageTemplate = ({
                 >
                   <FontAwesomeIcon icon={faDownload} />
                 </span>
-                Latest pyGPlates release v1.0.0
+                Latest pyGPlates release v1.1.0
               </a>
             </div>
             <div style={{ marginBottom: "1rem" }}>

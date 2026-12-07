@@ -30,7 +30,7 @@ The current stable release of GPlates is [GPlates 2.5](/news/2024-04-15-GPlates-
     </table>
 </div><br>
 
-The current stable release of pyGPlates is [pyGPlates 1.0.0](/news/2025-03-27-PyGPlates-1-0-0-released/), released in March 2025...
+The current stable release of pyGPlates is [pyGPlates 1.1.0](/news/2026-12-08-PyGPlates-1-1-0-released/), released in December 2026...
 
 <div class="download-box">
     <table>
@@ -44,7 +44,7 @@ The current stable release of pyGPlates is [pyGPlates 1.0.0](/news/2025-03-27-Py
             <td class="content" >
                 <a href="https://gplates.github.io/GPlates/pygplates/stable/pygplates_getting_started.html"
                     title="PyGPlates installation instructions">
-                <strong>Install pyGPlates 1.0.0</strong>
+                <strong>Install pyGPlates 1.1.0</strong>
                 </a>
                 <p>(the latest “stable” release)</p>
             </td>
