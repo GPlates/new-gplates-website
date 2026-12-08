@@ -28,3 +28,5 @@ What's new in pyGPlates 1.1:
 Before upgrading, please read "Changes that may affect existing scripts" in the [release notes](https://github.com/GPlates/GPlates/releases/tag/PyGPlates-1.1.0), which also have the installation instructions.
 
 PyGPlates [documentation and tutorials](/docs/) are available on the documentation page.
+
+<video src="/videos/pyGPlates-1.1_promo_square.mp4" width="100%" controls playsinline preload="metadata"></video>
