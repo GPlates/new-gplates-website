@@ -13,6 +13,8 @@ tags:
 ---
 [![PyBacktrack 1.5 paleobathymetry at 120, 80, 40 and 20 Ma](img/PyBacktrack-1-5-paper.png)](https://gmd.copernicus.org/articles/19/11843/2026/)
 
+*Figure: paleobathymetry from pyBacktrack 1.5 at (a) 120 Ma, (b) 80 Ma, (c) 40 Ma and (d) 20 Ma. From Müller et al. (2026), reproduced under CC BY 4.0.*
+
 The pyBacktrack 1.5 paper is now out in *Geoscientific Model Development*. PyBacktrack is an open-source Python package that reconstructs the past water depth (paleobathymetry) of ocean drill sites, industry wells and submerged crust in general, by combining a model of tectonic subsidence with sediment decompaction, isostatic correction, sea-level change and mantle-driven dynamic topography.
 
 What pyBacktrack 1.5 adds:
@@ -30,5 +32,3 @@ The open-access paper is available at [gmd.copernicus.org](https://gmd.copernicu
 Müller, R. D., Cannon, J., Williams, S., Dutkiewicz, A., and Wright, N. M.: PyBacktrack 1.5: a community tool for reconstructing paleobathymetry of drill sites, geohistory and global paleobathymetry, *Geosci. Model Dev.*, 19, 11843–11863, [https://doi.org/10.5194/gmd-19-11843-2026](https://doi.org/10.5194/gmd-19-11843-2026), 2026.
 
 <div style="text-align:center"><iframe src="https://www.youtube.com/embed/IjBypPp37DE" title="PyBacktrack 1.5" width="360" height="640" style="max-width:100%;border:0" allowfullscreen></iframe></div>
-
-*Figure: paleobathymetry from pyBacktrack 1.5 at (a) 120 Ma, (b) 80 Ma, (c) 40 Ma and (d) 20 Ma. From Müller et al. (2026), reproduced under CC BY 4.0.*
